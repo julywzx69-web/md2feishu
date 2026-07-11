@@ -1,0 +1,26 @@
+{
+  "name": "md2feishu",
+  "version": "0.1.0",
+  "description": "Markdown → Feishu (Lark) interactive card converter + im/v1/messages sender",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "md2feishu": "bin/md2feishu.mjs"
+  },
+  "scripts": {
+    "build": "node bin/md2feishu.mjs",
+    "send": "node bin/md2feishu.mjs --send",
+    "check": "node --check src/parser.js && node --check src/card-builder.js && node --check src/api.js && node --check src/index.js && node --check bin/md2feishu.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "markdown",
+    "feishu",
+    "lark",
+    "card",
+    "bot"
+  ],
+  "license": "MIT"
+}

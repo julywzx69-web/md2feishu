@@ -1,0 +1,7 @@
+.env
+.env.local
+node_modules/
+*.log
+# local-only (defense)
+.gh-token
+.DS_Store
